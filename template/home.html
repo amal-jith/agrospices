@@ -1,0 +1,216 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Agro Spices{% endblock %}
+
+    {% block content %}
+
+        <section class="header" style="background-image: url('{% static 'images/frame123.png' %}');">
+            <div class="container">
+
+                <div class="row row-cols-1 row-cols-md-2 g-4">
+                    <div class="col-md-6">
+                        <div class="card bg-transparent border-0">
+                          <div class="card-body">
+                            <h1 class="hero-text">Your Reliable Partner for Quality Spices</h1>
+                            <p class="hero-subtext">Supplying premium-grade spices in bulk with consistent quality, competitive pricing, and timely delivery.</p>
+                              <button type="button" class="btn explore-more-btn">Explore More</button>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <img src="{% static 'images/heroimage.png' %}" class="img-fluid" alt="...">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="container" id="aboutUs">
+
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+                <div class="col d-flex align-items-center">
+                    <div>
+                        <h1 class="hero-text-1">About Us</h1>
+                        <p class="hero-subtext-2">
+                            We are a Kerala-based spices supplier delivering fresh, high-quality spices at affordable prices.
+                            By sourcing directly from farmers and removing middlemen, we support fair farmer income while
+                            providing healthy, premium spices to our customers.
+                        </p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="{% static 'images/aboutImage.png' %}" class="img-fluid about-image" alt="...">
+                </div>
+            </div>
+
+        </div>
+
+        <section class="product-section" style="background-image: url('{% static 'images/productbg.png' %}');" id="ourProducts">
+            <div class="container" style="margin-top: 7.5rem; margin-bottom: 7.5rem;">
+
+                <h2 class="section-title-1">Our Products</h2>
+                <p class="section-sub-1">We offer a carefully selected range of premium spices and pure oils, sourced directly from farmers to ensure quality, freshness, and fair pricing</p>
+
+                <h2 class="section-title-2">Spices</h2>
+
+                <div class="product-card">
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col-md-5">
+                            <img src="{% static 'images/pro1.png' %}" class="img-fluid about-image" alt="...">
+                        </div>
+                        <div class="col-md-7 d-flex align-items-center">
+                            <div>
+                                <h2 class="pro-title">Black Pepper</h2>
+                                <p class="pro-subtitle">Premium cardamom from Kerala’s highlands, valued for its rich aroma, natural freshness, and authentic flavor.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col-md-7 d-flex align-items-center">
+                            <div>
+                                <h2 class="pro-title">Cardamom</h2>
+                                <p class="pro-subtitle">Sourced from Kerala’s highlands, our cardamom offers a rich aroma, fresh flavor, and consistent quality for everyday cooking.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <img src="{% static 'images/pro2.png' %}" class="img-fluid about-image" alt="...">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col-md-5">
+                            <img src="{% static 'images/pro3.png' %}" class="img-fluid about-image" alt="...">
+                        </div>
+                        <div class="col-md-7 d-flex align-items-center">
+                            <div>
+                                <h2 class="pro-title">Cinnamon</h2>
+                                <p class="pro-subtitle">Naturally sourced and carefully processed, our cinnamon delivers a warm aroma, rich flavor, and pure quality, perfect for both cooking and beverages</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col-md-7 d-flex align-items-center">
+                            <div>
+                                <h2 class="pro-title">Cloves</h2>
+                                <p class="pro-subtitle">Carefully sourced for quality, our cloves offer a strong aroma, rich flavor, and natural freshness, ideal for enhancing both sweet and savory dishes</p>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <img src="{% static 'images/pro4.png' %}" class="img-fluid about-image" alt="...">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col-md-5">
+                            <img src="{% static 'images/pro5.png' %}" class="img-fluid about-image" alt="...">
+                        </div>
+                        <div class="col-md-7 d-flex align-items-center">
+                            <div>
+                                <h2 class="pro-title">Dry Ginger</h2>
+                                <p class="pro-subtitle">Naturally dried and finely processed, our dry ginger delivers a strong aroma, warm spice, and pure quality, perfect for cooking and traditional use.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col-md-7 d-flex align-items-center">
+                            <div>
+                                <h2 class="pro-title">Star Anise</h2>
+                                <p class="pro-subtitle">Carefully sourced and naturally dried, our star anise offers a sweet, licorice-like aroma and rich flavor, ideal for both cooking and beverages</p>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <img src="{% static 'images/pro6.png' %}" class="img-fluid about-image" alt="...">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col-md-5">
+                            <img src="{% static 'images/pro7.png' %}" class="img-fluid about-image" alt="...">
+                        </div>
+                        <div class="col-md-7 d-flex align-items-center">
+                            <div>
+                                <h2 class="pro-title">Turmeric</h2>
+                                <p class="pro-subtitle">Naturally sourced and finely processed, our turmeric delivers a vibrant color, earthy aroma, and pure quality, perfect for everyday cooking and wellness use</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col-md-7 d-flex align-items-center">
+                            <div>
+                                <h2 class="pro-title">Cloves</h2>
+                                <p class="pro-subtitle">Carefully sourced for quality, our cloves offer a strong aroma, rich flavor, and natural freshness, ideal for enhancing both sweet and savory dishes</p>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <img src="{% static 'images/pro8.png' %}" class="img-fluid about-image" alt="...">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </section>
+
+        <div class="container">
+
+            <div style="margin-top: 7.51rem;"></div>
+
+            <h2 class="section-title-2">Oil</h2>
+
+            <div class="card oil-product border-0">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="{% static 'images/oil1.png' %}" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8 d-flex align-items-center">
+                  <div class="card-body">
+                    <h5 class="oil-title-1">Eucalyptus Oil</h5>
+                    <p class="oil-subtitle-1">Pure and naturally extracted, our eucalyptus oil is known for its refreshing aroma and therapeutic quality, ideal for wellness, relaxation, and everyday use</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card oil-product border-0">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="{% static 'images/oil2.png' %}" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8 d-flex align-items-center">
+                  <div class="card-body">
+                    <h5 class="oil-title-1">Lemongrass Oil</h5>
+                    <p class="oil-subtitle-1">Naturally extracted for purity, our lemongrass oil offers a fresh citrus aroma and high quality, ideal for wellness, relaxation, and everyday use</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+        </div>
+
+        <section class="footer-abv" style="background-image: url('{% static 'images/footerabv.jpg' %}');">
+            <div class="container">
+                <h1 class="footer-abv-title">Spices That Speak of Purity, Quality, and Tradition</h1>
+            </div>
+        </section>
+
+    {% endblock %}

@@ -1,0 +1,42 @@
+{% load static %}
+
+<nav class="navbar navbar-expand-lg bg-transparent">
+  <div class="container">
+
+    <!-- Left Menu -->
+    <div class="collapse navbar-collapse" id="navbarLeft">
+      <ul class="navbar-nav me-auto mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="/">Home</a>
+        </li>
+        <li class="nav-item mx-lg-3">
+          <a class="nav-link" href="#aboutUs">About Us</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Center Logo -->
+    <a class="navbar-brand mx-auto position-absolute start-50 translate-middle-x" href="/">
+      <img src="{% static 'images/agrospices.png' %}" alt="Logo">
+    </a>
+
+    <!-- Right Menu -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarRight">
+      <ul class="navbar-nav mb-lg-0">
+        <li class="nav-item ">
+          <a class="nav-link" href="#ourProducts">Our Products</a>
+        </li>
+        <li class="nav-item mx-lg-3">
+          <a class="nav-link" href="#">Contacts</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarLeft,#navbarRight">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+  </div>
+</nav>

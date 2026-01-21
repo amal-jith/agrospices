@@ -1,0 +1,329 @@
+/* Hide scrollbar for IE, Edge and Firefox */
+html {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Odor Mean Chey", serif;
+}
+
+
+/**navbar**/
+
+.navbar{
+    height: 8rem;
+}
+
+/* Centered fixed-width navbar content */
+.navbar > .container {
+    max-width: 47rem;   /* required width */
+    margin: 0 auto;     /* center horizontally */
+    position: relative;
+}
+
+.navbar-brand img {
+  max-height: 7rem;
+}
+
+@media (max-width: 991px) {
+  .navbar-brand {
+    position: static !important;
+    transform: none !important;
+  }
+}
+
+.nav-item a{
+    color: #6D1212;
+    border-bottom: 2px solid rgba(110,18,19,0);
+    font-family: "Nunito Sans";
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.875rem; /* 150% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+    padding: 0.625rem;
+    transition: 0.3s font-weight ease-in-out 0.3s border-bottom ease-in-out ;
+}
+
+.nav-item a:hover{
+    border-bottom: 2px solid #6E1213;
+    color: #6D1212;
+    font-weight: 800;
+}
+
+/**HEADER**/
+
+.header{
+    min-height: 120vh;
+    padding: 7rem 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    margin-top: -8rem;
+
+}
+@media (max-width: 1199.98px) {
+    .header {
+
+    }
+}
+@media (max-width: 991.98px) {
+    .header {
+
+    }
+}
+@media (max-width: 468px) {
+    .header {
+        padding: 4rem 0;
+
+    }
+}
+
+.hero-text{
+    color: #6D1212;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: #FFF;
+    font-family: "Odor Mean Chey";
+    font-size: 3.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 4.375rem; /* 116.667% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+    margin-bottom: 1.38rem;
+}
+
+.hero-subtext{
+    color: #1A1A1A;
+    font-family: "Nunito Sans";
+    font-size: 1.375rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.875rem; /* 136.364% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+    margin-bottom: 3.12rem;
+}
+
+.btn.explore-more-btn, .btn.explore-more-btn:hover{
+    display: flex;
+    height: 3.625rem;
+    padding: 0.75rem 1.39531rem 0.75rem 1.70113rem;
+    justify-content: flex-end;
+    align-items: center;
+    border-radius: 1rem;
+    background: #EE7E29;
+    color: #fff;
+}
+
+.hero-text-1{
+    color: #6D1212;
+    font-family: "Odor Mean Chey";
+    font-size: 3.125rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 4.375rem; /* 140% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+    margin-bottom: 2.5rem;
+}
+
+.hero-subtext-2{
+    color: #383838;
+    font-family: "Nunito Sans";
+    font-size: 1.625rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 2.25rem; /* 138.462% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+}
+
+.product-section {
+    min-height: 100vh;                /* full section height */
+    background-size: cover;           /* IMPORTANT */
+    background-position: bottom center;
+    padding: 6rem 0;
+}
+
+.section-title-1{
+    color: #6D1212;
+    font-family: "Odor Mean Chey";
+    font-size: 3.375rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 4.375rem; /* 129.63% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+    margin-bottom: 1.94rem;
+}
+
+.section-sub-1{
+    color: #383838;
+    font-family: "Nunito Sans";
+    font-size: 1.625rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 2.25rem; /* 138.462% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+    max-width: 51rem;
+    margin-bottom: 3.69rem;
+}
+
+.section-title-2{
+    color: #EE7E29;
+    font-family: "Odor Mean Chey";
+    font-size: 3rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 4.375rem; /* 145.833% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+}
+
+.product-card{
+    margin-top: 3.69rem;
+}
+
+
+.pro-title{
+    color: #6D1212;
+    font-family: "Nunito Sans";
+    font-size: 2rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2.25rem; /* 112.5% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+    margin-bottom: 1.94rem;
+}
+
+.pro-subtitle{
+    color: #383838;
+    font-family: "Nunito Sans";
+    font-size: 1.625rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 2.25rem; /* 138.462% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+}
+
+.card.oil-product{
+    border-radius: 1.25rem;
+    background: #EFF2DE;
+    padding: 1.5rem;
+
+    margin-top:3.69rem;
+}
+
+.oil-title-1{
+color: #6D1212;
+font-family: "Nunito Sans";
+font-size: 2rem;
+font-style: normal;
+font-weight: 700;
+line-height: 2.25rem; /* 112.5% */
+letter-spacing: 0.03125rem;
+text-transform: capitalize;
+margin-top: 1.69rem;
+}
+
+.oil-subtitle-1{
+    color: #383838;
+    font-family: "Nunito Sans";
+    font-size: 1.625rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 2.25rem; /* 138.462% */
+    letter-spacing: 0.03125rem;
+    text-transform: capitalize;
+}
+
+.footer-abv{
+   height: 36rem;;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    margin-top: 8rem;
+}
+
+.footer-abv-title{
+color: #FFF;
+font-family: "Odor Mean Chey";
+font-size: 3.75rem;
+font-style: normal;
+font-weight: 400;
+line-height: 4.375rem; /* 116.667% */
+letter-spacing: 0.03125rem;
+text-transform: capitalize;
+max-width: 32rem;
+}
+
+/**FOOTER**/
+
+.card.footer-card{
+background: #271C1C;
+    border-top: 1px solid rgba(0,0,0,0.2);
+    padding: 6.25rem 0 2rem 0;
+}
+
+.footer-heading {
+    font-size: 1.6rem;
+    color: #000000;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    font-family: "Nunito Sans";
+}
+.resource-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.resource-list li {
+    margin-bottom: 0.5rem;
+}
+.resource-list li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.3rem;
+    line-height: 1.5;
+    font-family: "Nunito Sans";
+    transition: color 0.3s;
+}
+
+.resource-list li a:hover {
+    color: #ffffff;
+}
+
+.footer-ai-venture a,
+.footer-ai-venture a:hover{
+text-decoration: none;
+color: #ffffff;
+font-family: "Nunito Sans";
+}
+.ryzen-footer a,
+.ryzen-footer a:hover{
+text-decoration: none;
+color: #ffffff;
+font-family: "Nunito Sans";
+}
+
+.social-media-group, .social-media{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
